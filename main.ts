@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const ENTRY =
-  "Madam Moiselle, inspired by: 10ml alcohol + 2ml oils. Top: orange, mandarin, bergamot, orange blossom. Heart: Turkish rose, jasmine, ylang ylang, mimosa. Base: patchouli, white musk, vanilla, vetiver, tonka, opoponax. Shake; macerate 4 wks dark; filter. Patch-test; never ingest.";
+  "Madam Moiselle, inspired: blend 2ml oils in 10ml alcohol. Top: orange, mandarin, bergamot, orange blossom. Heart: Turkish rose, jasmine, ylang ylang, mimosa. Base: patchouli, white musk, vanilla, vetiver, tonka, opoponax. Shake; macerate 4 wks; filter. Patch-test; never ingest.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR || "/output";
 mkdirSync(outDir, { recursive: true });
